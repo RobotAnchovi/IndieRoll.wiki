@@ -9,7 +9,7 @@ Welcome to the IndieRoll wiki!
 - **Delete:** Users can delete their reviews.
 
 
-## 2. Content (Movies/TV Shows) Management (Admin-Side)
+## 2. Content (Movies/TV Shows) Management (Creator-Side)
 
 - **Create:** Admins can add new movies or TV shows to the platform, including titles, descriptions, thumbnails, and video files.
 - **Read:** Admins and users can view the available content catalog.
@@ -22,7 +22,7 @@ Welcome to the IndieRoll wiki!
 - **Create:** Allow users to create new profiles within their account, enabling different family members to have personalized experiences.
 - **Read:** Users can view the details of each profile, including personalized recommendations, watch history, and settings.
 - **Update:** Users can update profile information, such as the profile name, avatar, and content preferences.
-- **Delete:** Users have the option to delete a profile if it's no longer needed.
+
 
 ## 1. Watchlist Management
 
