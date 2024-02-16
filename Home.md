@@ -22,6 +22,7 @@ Welcome to the IndieRoll wiki!
 - **Create:** Allow users to create new profiles within their account, enabling different family members to have personalized experiences.
 - **Read:** Users can view the details of each profile, including personalized recommendations, watch history, and settings.
 - **Update:** Users can update profile information, such as the profile name, avatar, and content preferences.
+-**Delete:** Users can delete their profile.
 
 
 ## 1. Watchlist Management
