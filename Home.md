@@ -6,7 +6,7 @@ Welcome to the IndieRoll wiki!
 - **Create:** Users can leave ratings (e.g., stars) and reviews for movies and TV shows they've watched.
 - **Read:** All users can read the ratings and reviews left by others.
 - **Update:** Users can update their rating or review for a title if they wish to change their feedback.
-- **Partial Aspect:** While technically possible, deleting ratings and reviews is less common in user-driven content platforms, as it can affect the overall rating system and content discovery. However, this operation could be included, allowing users full control over their contributions.
+- **Delete:** Users can delete their reviews.
 
 
 ## 2. Content (Movies/TV Shows) Management (Admin-Side)
