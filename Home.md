@@ -11,10 +11,10 @@ Welcome to the IndieRoll wiki!
 
 ## 2. Content (Movies/TV Shows) Management (Creator-Side)
 
-- **Create:** Admins can add new movies or TV shows to the platform, including titles, descriptions, thumbnails, and video files.
-- **Read:** Admins and users can view the available content catalog.
-- **Update:** Admins can update content details (e.g., change a movie's description, update the thumbnail, add new episodes to a TV show).
-- **Delete:** Admins can remove content that is no longer available or appropriate.
+- **Create:** Creators can add new movies or TV shows to the platform, including titles, descriptions, thumbnails, and video files.
+- **Read:** Creators and users can view the available content catalog.
+- **Update:** Creators can update content details (e.g., change a movie's description, update the thumbnail, add new episodes to a TV show).
+- **Delete:** Creators can remove content that is no longer available or appropriate.
 
 # Partial CRUD Features
 ## 1. User Profile Management
