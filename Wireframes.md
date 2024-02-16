@@ -13,3 +13,6 @@
 ![13 - Submit a film](https://github.com/RobotAnchovi/IndieRoll/assets/140855478/35c19873-a187-43d6-b6fc-94e8c3401360)
 ![14 - Movie Information (creator)](https://github.com/RobotAnchovi/IndieRoll/assets/140855478/a83c6852-bd00-470d-8c59-e0e7e0961dbc)
 ![15 - Movie Information (creator)-1](https://github.com/RobotAnchovi/IndieRoll/assets/140855478/69b5bc18-21d6-4207-be07-257548144178)
+
+
+# Wireframes created by Dwayne Walker ([worldofcreatives](https://github.com/worldofcreatives))
